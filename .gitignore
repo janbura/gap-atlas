@@ -1,0 +1,19 @@
+# Review data and collected papers
+reviews/
+
+# Keys and local environment files
+*.key
+.env
+.env.*
+
+# Working notes for Claude, kept on this computer only
+CLAUDE.md
+
+# Personal settings
+.claude/settings.local.json
+.vscode/
+
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store

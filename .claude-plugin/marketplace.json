@@ -1,0 +1,14 @@
+{
+  "name": "gap-atlas",
+  "description": "Plugins for finding research gaps in academic literature",
+  "owner": {
+    "name": "Jan Burakowski"
+  },
+  "plugins": [
+    {
+      "name": "gap-atlas",
+      "source": "./plugins/gap-atlas",
+      "description": "Where is the gap? Collect academic papers, find what is missing and map it"
+    }
+  ]
+}
