@@ -3,6 +3,14 @@
     "openalex": {
       "type": "http",
       "url": "https://mcp.openalex.org/mcp"
+    },
+    "lacuna": {
+      "type": "http",
+      "url": "https://lacuna.tiptreesystems.com/api/mcp"
+    },
+    "alphaxiv": {
+      "type": "http",
+      "url": "https://api.alphaxiv.org/mcp/v1"
     }
   }
 }

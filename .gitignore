@@ -10,7 +10,7 @@ reviews/
 CLAUDE.md
 
 # Personal settings
-.claude/settings.local.json
+.claude/
 .vscode/
 
 # Python and macOS

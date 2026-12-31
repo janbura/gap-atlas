@@ -1,11 +1,11 @@
 {
   "name": "gap-atlas",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Where is the gap? Skills for academic literature review: collect every relevant paper, find and test research gaps, and explore them on an interactive map.",
   "author": {
     "name": "Jan Burakowski"
   },
   "repository": "https://github.com/janbura/gap-atlas",
   "license": "MIT",
-  "keywords": ["literature-review", "academic-research", "research-gaps", "openalex"]
+  "keywords": ["literature-review", "academic-research", "research-gaps", "openalex", "lacuna", "alphaxiv"]
 }
